@@ -22,4 +22,4 @@
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/shivaninagdanagda
+- LinkedIn: https://www.linkedin.com/in/shivanionagda/
